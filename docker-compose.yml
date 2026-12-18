@@ -5,5 +5,7 @@ services:
       - "8003:8003"
     env_file:
       - .env
+    environment:
+      - DATABASE_URL=sqlite:////app/data/booking.db
     volumes:
       - ./data:/app/data
